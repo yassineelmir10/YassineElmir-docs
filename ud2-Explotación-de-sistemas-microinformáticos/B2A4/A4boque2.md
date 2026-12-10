@@ -177,3 +177,6 @@ Enlace: [WD_BLACK SN770](https://www.westerndigital.com/products/internal-drives
 La placa base MSI B650 GAMING PLUS WIFI permite montar un equipo basado en procesadores AMD Ryzen con socket AM5, memoria DDR5 y almacenamiento SSD M.2 NVMe.
 
 Los componentes seleccionados cumplen los requisitos técnicos de socket, memoria e interfaz de almacenamiento de la placa base, por lo que constituyen una configuración compatible.
+
+
+[Volver ](../index2.md) 

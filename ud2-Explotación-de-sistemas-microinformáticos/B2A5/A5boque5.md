@@ -110,3 +110,6 @@ Plug and Play permite que el sistema operativo detecte y configure automáticame
 - [Intel – Identificación de gráficos Intel](https://www.intel.com/content/www/us/en/support/articles/000005718/processors/intel-core-processors.html)
 - [Linux Mint – Página oficial](https://linuxmint.com/)
 - [Ubuntu – Documentación oficial](https://docs.ubuntu.com/)
+
+
+[Volver ](../index2.md) 

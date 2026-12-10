@@ -19,4 +19,12 @@ Bloque 2 :
 [Actividad 4](./B2A4/A4boque2.md)    
 [Actividad 5](./B2A5/A5boque5.md)        
 [Actividad 6](./B2A6/A6B2.md)  
+
+Bloque  : 3
+
+[Actividad 1](./B3A1/A1B3.md)      
+[Actividad 2](./B3A2/B3A2.md)     
+[Actividad 3](./B3A3/B3A3.md)    
+
+
 [Volver a la página principal](../index.md)   
